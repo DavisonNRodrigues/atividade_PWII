@@ -1,0 +1,24 @@
+{
+  "name": "atividade_pwii",
+  "version": "1.0.0",
+  "description": "atividade de pwII",
+  "homepage": "https://github.com/DavisonNRodrigues/atividade_PWII#readme",
+  "bugs": {
+    "url": "https://github.com/DavisonNRodrigues/atividade_PWII/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DavisonNRodrigues/atividade_PWII.git"
+  },
+  "license": "ISC",
+  "author": "davison",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "vite": "^8.2.1"
+  }
+}
