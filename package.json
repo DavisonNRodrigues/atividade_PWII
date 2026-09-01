@@ -1,24 +1,17 @@
 {
-  "name": "atividade_pwii",
+  "name": "exemplo-grid-bootstrap-vite",
+  "private": true,
   "version": "1.0.0",
-  "description": "atividade de pwII",
-  "homepage": "https://github.com/DavisonNRodrigues/atividade_PWII#readme",
-  "bugs": {
-    "url": "https://github.com/DavisonNRodrigues/atividade_PWII/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/DavisonNRodrigues/atividade_PWII.git"
-  },
-  "license": "ISC",
-  "author": "davison",
-  "type": "commonjs",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "react": "^19.2.8",
-    "vite": "^8.2.1"
+    "bootstrap": "^5.3.3"
+  },
+  "devDependencies": {
+    "vite": "^8.2.0"
   }
 }
