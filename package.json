@@ -1,14 +1,29 @@
 {
   "name": "exemplo-grid-bootstrap-vite",
-  "private": true,
   "version": "1.0.0",
+  "private": true,
+  "description": "Como executar:",
+  "homepage": "https://github.com/DavisonNRodrigues/atividade_PWII#readme",
+  "bugs": {
+    "url": "https://github.com/DavisonNRodrigues/atividade_PWII/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DavisonNRodrigues/atividade_PWII.git"
+  },
+  "license": "ISC",
+  "author": "",
   "type": "module",
+  "main": "index.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^6.1.1",
     "bootstrap": "^5.3.3"
   },
   "devDependencies": {
